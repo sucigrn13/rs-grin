@@ -149,4 +149,4 @@ WHERE `youtube_id` = 'IisgnbMoS1U';";}i:14;a:3:{s:2:"db";s:5:"db_rs";s:5:"table"
 -- ============================================================;";}}Import_message|a:2:{s:7:"message";s:198:"<div class="alert alert-success" role="alert">
   <img src="themes/dot.gif" title="" alt="" class="icon ic_s_success"> <em>Impor telah selesai, 5 kueri dilakukan.</em> (update_fitur_baru.sql)
 </div>
-";s:11:"go_back_url";s:41:"index.php?route=/d
+";s:11:"go_back_url";s:41:"index.php?route=/database/import&db=db_rs";}is_multi_query|b:1;__upload_status|a:1:{s:7:"handler";s:47:"PhpMyAdmin\Plugins\Import\Upload\UploadNoplugin";}sql_from_query_box|b:1;errors|a:0:{}
