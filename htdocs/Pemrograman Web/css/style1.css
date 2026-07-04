@@ -1,0 +1,103 @@
+/* ============================= */
+/* BODY */
+/* ============================= */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #bce5da, #a8e6cf, #7ac0ae);
+}
+
+/* ============================= */
+/* JUDUL */
+/* ============================= */
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 1px;
+}
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+header {
+  background-color: #3c574f;
+  color: #cee6da;
+  padding: 15px 20px;
+  text-align: center;
+}
+
+/* ============================= */
+/* NAV */
+/* ============================= */
+header nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+header nav ul li {
+  display: inline;
+  margin: 0 10px;
+  border-right: 1px dotted #667971;
+  padding-right: 15px;
+}
+
+header nav ul li:last-child {
+  border-right: none;
+}
+
+header nav ul li a {
+  color: #a0d7b8;
+  text-decoration: none;
+}
+
+header nav ul li a:hover {
+  font-weight: bold;
+}
+
+/* ============================= */
+/* SECTION */
+/* ============================= */
+section {
+  padding: 30px;
+  text-align: center;
+  background: linear-gradient(135deg, #2e5f4f, #3f8f73, #7ac0ae);
+  border-radius: 15px;
+  margin: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  color: #eafff7;
+}
+
+/* ============================= */
+/* CONTAINER */
+/* ============================= */
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* ============================= */
+/* MENU */
+/* ============================= */
+.menu-item {
+  background: rgba(255,255,255,0.15);
+  padding: 20px;
+  border-radius: 15px;
+  margin: 15px 0;
+  backdrop-filter: blur(5px);
+}
+
+.menu-item img {
+  max-width: 40%;
+  border-radius: 10px;
+}
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+footer {
+  background-color: #aae4d9;
+  color: #2f5d50;
+  text-align: center;
+  padding: 10px;
+}

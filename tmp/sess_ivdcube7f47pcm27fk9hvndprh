@@ -1,0 +1,152 @@
+ PMA_token |s:32:"626e3d386d2c4a646d2e493b32593b21"; HMAC_secret |s:16:"h2(_>Yr+Z|kN;.M^";browser_access_time|a:7:{s:7:"default";i:1783186856;s:36:"99fe6969-29e8-439f-91ac-076823822365";i:1783174699;s:36:"e9b49a37-ff97-0b25-ce61-94dd0572796b";i:1783177516;s:36:"4fd9f119-06be-9a19-08d5-ee78dfabdffa";i:1783180112;s:36:"d95c6e24-52a0-3dc7-75c2-26a5cba4ac0e";i:1783182755;s:36:"d484c75c-2b30-aef2-254c-8a22c188cc65";i:1783184526;s:36:"be9c9627-2a84-f45b-b98a-d25e41c295ab";i:1783188252;}relation|a:1:{i:1;a:41:{s:7:"version";s:5:"5.2.1";s:4:"user";s:4:"root";s:2:"db";s:10:"phpmyadmin";s:8:"bookmark";s:13:"pma__bookmark";s:15:"central_columns";s:20:"pma__central_columns";s:11:"column_info";s:16:"pma__column_info";s:17:"designer_settings";s:22:"pma__designer_settings";s:16:"export_templates";s:21:"pma__export_templates";s:8:"favorite";s:13:"pma__favorite";s:7:"history";s:12:"pma__history";s:16:"navigationhiding";s:21:"pma__navigationhiding";s:9:"pdf_pages";s:14:"pma__pdf_pages";s:6:"recent";s:11:"pma__recent";s:8:"relation";s:13:"pma__relation";s:13:"savedsearches";s:18:"pma__savedsearches";s:12:"table_coords";s:17:"pma__table_coords";s:10:"table_info";s:15:"pma__table_info";s:13:"table_uiprefs";s:18:"pma__table_uiprefs";s:8:"tracking";s:13:"pma__tracking";s:10:"userconfig";s:15:"pma__userconfig";s:10:"usergroups";s:15:"pma__usergroups";s:5:"users";s:10:"pma__users";s:12:"bookmarkwork";b:1;s:8:"mimework";b:1;s:18:"centralcolumnswork";b:1;s:8:"commwork";b:1;s:9:"menuswork";b:1;s:20:"designersettingswork";b:1;s:11:"displaywork";b:1;s:19:"exporttemplateswork";b:1;s:12:"favoritework";b:1;s:7:"navwork";b:1;s:7:"pdfwork";b:1;s:10:"recentwork";b:1;s:7:"relwork";b:1;s:17:"savedsearcheswork";b:1;s:11:"historywork";b:1;s:12:"trackingwork";b:1;s:11:"uiprefswork";b:1;s:14:"userconfigwork";b:1;s:8:"allworks";b:1;}}tmpval|a:16:{s:14:"favoriteTables";a:1:{i:1;a:0:{}}s:12:"recentTables";a:1:{i:1;a:9:{i:0;a:2:{s:2:"db";s:5:"db_rs";s:5:"table";s:11:"pemeriksaan";}i:1;a:2:{s:2:"db";s:5:"db_rs";s:5:"table";s:5:"users";}i:2;a:2:{s:2:"db";s:5:"db_rs";s:5:"table";s:6:"pasien";}i:3;a:2:{s:2:"db";s:5:"db_rs";s:5:"table";s:6:"dokter";}i:4;a:2:{s:2:"db";s:14:"rs_grin_medika";s:5:"table";s:5:"users";}i:5;a:2:{s:2:"db";s:12:"db_websulsel";s:5:"table";s:11:"objekwisata";}i:6;a:2:{s:2:"db";s:12:"db_websulsel";s:5:"table";s:7:"makanan";}i:7;a:2:{s:2:"db";s:12:"db_mahasiswa";s:5:"table";s:9:"mahasiswa";}i:8;a:2:{s:2:"db";s:10:"db_seminar";s:5:"table";s:7:"peserta";}}}s:18:"table_limit_offset";i:0;s:21:"table_limit_offset_db";s:5:"db_rs";s:5:"query";a:10:{s:32:"1a0e1e73285fa82ab97ebb4a09f3268a";a:8:{s:3:"sql";s:429:"INSERT INTO `video_edukasi` (`judul`, `deskripsi`, `youtube_id`, `kategori`)
+SELECT * FROM (SELECT
+  'WHO: Cara Cuci Tangan dengan Sabun dan Air' AS judul,
+  'Demonstrasi resmi WHO tentang teknik mencuci tangan dengan sabun dan air yang benar dan efektif.' AS deskripsi,
+  '3PmVJQUCm4E' AS youtube_id,
+  'Pencegahan Penyakit' AS kategori
+) AS tmp WHERE NOT EXISTS (SELECT 1 FROM `video_edukasi` WHERE youtube_id = '3PmVJQUCm4E');";s:12:"repeat_cells";i:100;s:8:"max_rows";i:25;s:3:"pos";i:0;s:6:"pftext";s:1:"P";s:18:"relational_display";s:1:"K";s:9:"geoOption";s:4:"GEOM";s:14:"display_binary";b:1;}s:32:"ed60957babb5e6677a591b5476f9e5f0";a:8:{s:3:"sql";s:430:"INSERT INTO `video_edukasi` (`judul`, `deskripsi`, `youtube_id`, `kategori`)
+SELECT * FROM (SELECT
+  '6 Pelatihan Dasar Pertolongan Pertama pada Kecelakaan' AS judul,
+  'Video edukasi dasar-dasar pertolongan pertama (P3K) yang perlu diketahui setiap orang.' AS deskripsi,
+  '15wBdjtHMP0' AS youtube_id,
+  'Pertolongan Pertama' AS kategori
+) AS tmp WHERE NOT EXISTS (SELECT 1 FROM `video_edukasi` WHERE youtube_id = '15wBdjtHMP0');";s:12:"repeat_cells";i:100;s:8:"max_rows";i:25;s:3:"pos";i:0;s:6:"pftext";s:1:"P";s:18:"relational_display";s:1:"K";s:9:"geoOption";s:4:"GEOM";s:14:"display_binary";b:1;}s:32:"f8cdaa64bd2ad82ebb48ebae535449cb";a:8:{s:3:"sql";s:417:"INSERT INTO `video_edukasi` (`judul`, `deskripsi`, `youtube_id`, `kategori`)
+SELECT * FROM (SELECT
+  'Pola Makan Sehat untuk Dunia yang Lebih Sehat' AS judul,
+  'Mengapa pola makan seimbang penting bagi tubuh, keluarga, dan lingkungan sekitar kita.' AS deskripsi,
+  'XMcab1MFaLc' AS youtube_id,
+  'Gizi & Nutrisi' AS kategori
+) AS tmp WHERE NOT EXISTS (SELECT 1 FROM `video_edukasi` WHERE youtube_id = 'XMcab1MFaLc');";s:12:"repeat_cells";i:100;s:8:"max_rows";i:25;s:3:"pos";i:0;s:6:"pftext";s:1:"P";s:18:"relational_display";s:1:"K";s:9:"geoOption";s:4:"GEOM";s:14:"display_binary";b:1;}s:32:"02848d907860c1ae0989e3e5921911ab";a:8:{s:3:"sql";s:437:"INSERT INTO `video_edukasi` (`judul`, `deskripsi`, `youtube_id`, `kategori`)
+SELECT * FROM (SELECT
+  'Peduli pada Kesehatan Mental Orang di Sekitar Kita' AS judul,
+  'Pentingnya saling memperhatikan dan mengenali tanda-tanda seseorang sedang kesulitan secara mental.' AS deskripsi,
+  'tX8TgVR33KM' AS youtube_id,
+  'Kesehatan Mental' AS kategori
+) AS tmp WHERE NOT EXISTS (SELECT 1 FROM `video_edukasi` WHERE youtube_id = 'tX8TgVR33KM');";s:12:"repeat_cells";i:100;s:8:"max_rows";i:25;s:3:"pos";i:0;s:6:"pftext";s:1:"P";s:18:"relational_display";s:1:"K";s:9:"geoOption";s:4:"GEOM";s:14:"display_binary";b:1;}s:32:"f1846fcbbb7523cce0f91b0a798eb02e";a:8:{s:3:"sql";s:294:"-- ============================================================
+-- SELESAI ✅  Video edukasi sudah diperbaiki dan ditambah.
+-- Admin tetap bisa menambah/menghapus video lain lewat menu
+-- Video Edukasi di panel Admin kapan saja.
+-- ============================================================;";s:12:"repeat_cells";i:100;s:8:"max_rows";i:25;s:3:"pos";i:0;s:6:"pftext";s:1:"P";s:18:"relational_display";s:1:"K";s:9:"geoOption";s:4:"GEOM";s:14:"display_binary";b:1;}s:32:"c57ebf0ef23fea21a7f43618b5679fbd";a:8:{s:3:"sql";s:527:"-- ============================================================
+--  UPDATE FITUR BARU — RS GRIN MEDIKA
+--  Jalankan file ini di phpMyAdmin (tab Import / SQL) pada
+--  database db_rs yang SUDAH ADA, jika tidak ingin mengulang
+--  import schema.sql dari awal (supaya data lama tidak hilang).
+--
+--  Fitur baru:
+--  1. Tabel `surat`         -> Surat Rujukan / Keterangan Sakit / Sehat
+--  2. Tabel `video_edukasi` -> Video edukasi kesehatan (YouTube)
+-- ============================================================
+
+USE `db_rs`;";s:12:"repeat_cells";i:100;s:8:"max_rows";i:25;s:3:"pos";i:0;s:6:"pftext";s:1:"P";s:18:"relational_display";s:1:"K";s:9:"geoOption";s:4:"GEOM";s:14:"display_binary";b:1;}s:32:"003115bb16dafee68eb143c38032a401";a:8:{s:3:"sql";s:1256:"CREATE TABLE IF NOT EXISTS `surat` (
+  `id_surat`       INT(11)      NOT NULL AUTO_INCREMENT,
+  `nomor_surat`    VARCHAR(50)  NOT NULL,
+  `jenis`          ENUM('rujukan','sakit','sehat') NOT NULL DEFAULT 'rujukan',
+  `pasien_id`      INT(11)      NOT NULL,
+  `dokter_id`      INT(11)      NOT NULL,
+  `tujuan`         VARCHAR(150) DEFAULT NULL COMMENT 'RS/dokter/spesialis tujuan (khusus surat rujukan)',
+  `diagnosa`       TEXT         DEFAULT NULL,
+  `catatan`        TEXT         DEFAULT NULL COMMENT 'Isi/keterangan tambahan surat',
+  `lama_istirahat` INT(11)      DEFAULT NULL COMMENT 'Jumlah hari istirahat (khusus surat sakit)',
+  `tanggal_surat`  DATE         NOT NULL,
+  `created_at`     TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id_surat`),
+  KEY `idx_surat_pasien` (`pasien_id`),
+  KEY `idx_surat_dokter` (`dokter_id`),
+  CONSTRAINT `fk_surat_pasien`
+    FOREIGN KEY (`pasien_id`) REFERENCES `pasien` (`id_pasien`)
+    ON DELETE CASCADE ON UPDATE CASCADE,
+  CONSTRAINT `fk_surat_dokter`
+    FOREIGN KEY (`dokter_id`) REFERENCES `dokter` (`id_dokter`)
+    ON DELETE CASCADE ON UPDATE CASCADE
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+  COMMENT='Surat rujukan / keterangan sakit / keterangan sehat';";s:12:"repeat_cells";i:100;s:8:"max_rows";i:25;s:3:"pos";i:0;s:6:"pftext";s:1:"P";s:18:"relational_display";s:1:"K";s:9:"geoOption";s:4:"GEOM";s:14:"display_binary";b:1;}s:32:"9e141eccb32fbc582bbd3579355a0565";a:8:{s:3:"sql";s:531:"CREATE TABLE IF NOT EXISTS `video_edukasi` (
+  `id_video`    INT(11)      NOT NULL AUTO_INCREMENT,
+  `judul`       VARCHAR(150) NOT NULL,
+  `deskripsi`   TEXT         DEFAULT NULL,
+  `youtube_id`  VARCHAR(30)  NOT NULL COMMENT 'ID video YouTube (contoh: dQw4w9WgXcQ)',
+  `kategori`    VARCHAR(50)  NOT NULL DEFAULT 'Umum',
+  `created_at`  TIMESTAMP    NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  PRIMARY KEY (`id_video`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci
+  COMMENT='Video edukasi kesehatan dari YouTube';";s:12:"repeat_cells";i:100;s:8:"max_rows";i:25;s:3:"pos";i:0;s:6:"pftext";s:1:"P";s:18:"relational_display";s:1:"K";s:9:"geoOption";s:4:"GEOM";s:14:"display_binary";b:1;}s:32:"9f34ccdab4d27d54314116821e9a6d8b";a:8:{s:3:"sql";s:466:"-- Contoh data video edukasi (boleh dihapus/diganti lewat menu admin)
+INSERT INTO `video_edukasi` (`judul`, `deskripsi`, `youtube_id`, `kategori`)
+SELECT * FROM (SELECT
+  'Pentingnya Cuci Tangan Pakai Sabun' AS judul,
+  'Edukasi langkah cuci tangan yang benar untuk mencegah penyakit menular.' AS deskripsi,
+  'IisgnbMfKvI' AS youtube_id,
+  'Pencegahan Penyakit' AS kategori
+) AS tmp
+WHERE NOT EXISTS (SELECT 1 FROM `video_edukasi` WHERE youtube_id = 'IisgnbMfKvI');";s:12:"repeat_cells";i:100;s:8:"max_rows";i:25;s:3:"pos";i:0;s:6:"pftext";s:1:"P";s:18:"relational_display";s:1:"K";s:9:"geoOption";s:4:"GEOM";s:14:"display_binary";b:1;}s:32:"cdd6e3024e77964512c6194d3de72b7b";a:8:{s:3:"sql";s:194:"-- ============================================================
+-- SELESAI ✅  Tabel `surat` dan `video_edukasi` siap digunakan.
+-- ============================================================;";s:12:"repeat_cells";i:100;s:8:"max_rows";i:25;s:3:"pos";i:0;s:6:"pftext";s:1:"P";s:18:"relational_display";s:1:"K";s:9:"geoOption";s:4:"GEOM";s:14:"display_binary";b:1;}}s:6:"pftext";s:1:"P";s:18:"relational_display";s:1:"K";s:9:"geoOption";s:4:"GEOM";s:14:"display_binary";b:1;s:12:"display_blob";b:0;s:19:"hide_transformation";b:0;s:3:"pos";i:0;s:8:"max_rows";i:25;s:12:"repeat_cells";i:100;s:13:"table_uiprefs";a:1:{i:1;a:1:{s:5:"db_rs";a:4:{s:6:"dokter";a:0:{}s:11:"pemeriksaan";a:0:{}s:6:"pasien";a:0:{}s:5:"users";a:0:{}}}}s:20:"possible_as_geometry";b:1;}two_factor_check|b:1;cache|a:3:{s:8:"server_1";a:4:{s:15:"userprefs_mtime";i:1783186856;s:14:"userprefs_type";s:2:"db";s:12:"config_mtime";i:1447170388;s:9:"userprefs";a:3:{s:7:"Console";a:1:{s:4:"Mode";s:8:"collapse";}s:4:"lang";s:2:"id";s:15:"NavigationWidth";i:0;}}s:13:"server_1_root";a:17:{s:17:"is_create_db_priv";b:1;s:14:"is_reload_priv";b:1;s:12:"db_to_create";s:0:"";s:30:"dbs_where_create_table_allowed";a:1:{i:0;s:1:"*";}s:11:"dbs_to_test";b:0;s:9:"proc_priv";b:1;s:10:"table_priv";b:1;s:8:"col_priv";b:1;s:7:"db_priv";b:1;s:11:"binary_logs";a:0:{}s:18:"menu-levels-server";a:13:{s:9:"databases";s:10:"Basis data";s:3:"sql";s:3:"SQL";s:6:"status";s:6:"Status";s:6:"rights";s:8:"Pengguna";s:6:"export";s:6:"Ekspor";s:6:"import";s:5:"Impor";s:8:"settings";s:10:"Pengaturan";s:6:"binlog";s:9:"Log biner";s:11:"replication";s:9:"Replikasi";s:4:"vars";s:8:"Variabel";s:7:"charset";s:12:"Set Karakter";s:7:"plugins";s:6:"Plugin";s:6:"engine";s:5:"Mesin";}s:14:"menu-levels-db";a:14:{s:9:"structure";s:8:"Struktur";s:3:"sql";s:3:"SQL";s:6:"search";s:4:"Cari";s:5:"query";s:5:"Kueri";s:6:"export";s:6:"Ekspor";s:6:"import";s:5:"Impor";s:9:"operation";s:7:"Operasi";s:10:"privileges";s:9:"Hak Akses";s:8:"routines";s:7:"Routine";s:6:"events";s:5:"Event";s:8:"triggers";s:7:"Trigger";s:8:"tracking";s:9:"Pelacakan";s:8:"designer";s:8:"Desainer";s:15:"central_columns";s:12:"Tengah kolom";}s:17:"menu-levels-table";a:11:{s:6:"browse";s:8:"Jelajahi";s:9:"structure";s:8:"Struktur";s:3:"sql";s:3:"SQL";s:6:"search";s:4:"Cari";s:6:"insert";s:9:"Tambahkan";s:6:"export";s:6:"Ekspor";s:6:"import";s:5:"Impor";s:10:"privileges";s:9:"Hak Akses";s:9:"operation";s:7:"Operasi";s:8:"tracking";s:9:"Pelacakan";s:8:"triggers";s:7:"Trigger";}s:19:"profiling_supported";b:1;s:12:"is_superuser";b:1;s:14:"mysql_cur_user";s:14:"root@localhost";s:12:"is_grantuser";b:1;}s:13:"version_check";a:2:{s:8:"response";s:411:"{
+    "version": "5.2.3",
+    "date": "2025-10-08",
+    "releases": [
+        {
+            "version": "5.2.3",
+            "date": "2025-10-08",
+            "php_versions": ">=7.2,<8.4",
+            "mysql_versions": ">=5.5"
+        },
+        {
+            "version": "4.9.11",
+            "date": "2023-02-08",
+            "php_versions": ">=5.5,<8.0",
+            "mysql_versions": ">=5.5"
+        }
+    ]
+}";s:9:"timestamp";i:1783158026;}}git_location|N;is_git_revision|b:0;ConfigFile1|a:3:{s:15:"NavigationWidth";i:0;s:7:"Console";a:1:{s:4:"Mode";s:8:"collapse";}s:7:"Servers";a:1:{i:1;a:2:{s:7:"only_db";s:0:"";s:7:"hide_db";s:0:"";}}}debug|a:0:{}flashMessages|a:0:{}sql_history|a:25:{i:0;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:6:"pasien";s:8:"sqlquery";s:22:"SELECT * FROM `pasien`";}i:1;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:5:"users";s:8:"sqlquery";s:21:"SELECT * FROM `users`";}i:2;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:11:"pemeriksaan";s:8:"sqlquery";s:27:"SELECT * FROM `pemeriksaan`";}i:3;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:17:"-- nyalakan lagi;";}i:4;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:240:"-- ============================================================
+-- SELESAI ✅
+-- Struktur tabel siap digunakan.
+-- Tidak ada password hardcoded — semua user daftar sendiri.
+-- ============================================================;";}i:5;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:17:"-- nyalakan lagi;";}i:6;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:240:"-- ============================================================
+-- SELESAI ✅
+-- Struktur tabel siap digunakan.
+-- Tidak ada password hardcoded — semua user daftar sendiri.
+-- ============================================================;";}i:7;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:17:"-- nyalakan lagi;";}i:8;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:240:"-- ============================================================
+-- SELESAI ✅
+-- Struktur tabel siap digunakan.
+-- Tidak ada password hardcoded — semua user daftar sendiri.
+-- ============================================================;";}i:9;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:27:"SET FOREIGN_KEY_CHECKS = 1;";}i:10;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:240:"-- ============================================================
+-- SELESAI ✅
+-- Struktur tabel siap digunakan.
+-- Tidak ada password hardcoded — semua user daftar sendiri.
+-- ============================================================;";}i:11;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:194:"-- ============================================================
+-- SELESAI ✅  Tabel `surat` dan `video_edukasi` siap digunakan.
+-- ============================================================;";}i:12;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:27:"SET FOREIGN_KEY_CHECKS = 1;";}i:13;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:161:"-- 1) Perbaiki ID video yang salah ketik (IisgnbMoS1U -> IisgnbMfKvI)
+UPDATE `video_edukasi`
+SET `youtube_id` = 'IisgnbMfKvI'
+WHERE `youtube_id` = 'IisgnbMoS1U';";}i:14;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:240:"-- ============================================================
+-- SELESAI ✅
+-- Struktur tabel siap digunakan.
+-- Tidak ada password hardcoded — semua user daftar sendiri.
+-- ============================================================;";}i:15;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:294:"-- ============================================================
+-- SELESAI ✅  Video edukasi sudah diperbaiki dan ditambah.
+-- Admin tetap bisa menambah/menghapus video lain lewat menu
+-- Video Edukasi di panel Admin kapan saja.
+-- ============================================================;";}i:16;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:194:"-- ============================================================
+-- SELESAI ✅  Tabel `surat` dan `video_edukasi` siap digunakan.
+-- ============================================================;";}i:17;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:27:"SET FOREIGN_KEY_CHECKS = 1;";}i:18;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:240:"-- ============================================================
+-- SELESAI ✅
+-- Struktur tabel siap digunakan.
+-- Tidak ada password hardcoded — semua user daftar sendiri.
+-- ============================================================;";}i:19;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:294:"-- ============================================================
+-- SELESAI ✅  Video edukasi sudah diperbaiki dan ditambah.
+-- Admin tetap bisa menambah/menghapus video lain lewat menu
+-- Video Edukasi di panel Admin kapan saja.
+-- ============================================================;";}i:20;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:194:"-- ============================================================
+-- SELESAI ✅  Tabel `surat` dan `video_edukasi` siap digunakan.
+-- ============================================================;";}i:21;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:27:"SET FOREIGN_KEY_CHECKS = 1;";}i:22;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:240:"-- ============================================================
+-- SELESAI ✅
+-- Struktur tabel siap digunakan.
+-- Tidak ada password hardcoded — semua user daftar sendiri.
+-- ============================================================;";}i:23;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:294:"-- ============================================================
+-- SELESAI ✅  Video edukasi sudah diperbaiki dan ditambah.
+-- Admin tetap bisa menambah/menghapus video lain lewat menu
+-- Video Edukasi di panel Admin kapan saja.
+-- ============================================================;";}i:24;a:3:{s:2:"db";s:5:"db_rs";s:5:"table";s:0:"";s:8:"sqlquery";s:194:"-- ============================================================
+-- SELESAI ✅  Tabel `surat` dan `video_edukasi` siap digunakan.
+-- ============================================================;";}}Import_message|a:2:{s:7:"message";s:198:"<div class="alert alert-success" role="alert">
+  <img src="themes/dot.gif" title="" alt="" class="icon ic_s_success"> <em>Impor telah selesai, 5 kueri dilakukan.</em> (update_fitur_baru.sql)
+</div>
+";s:11:"go_back_url";s:41:"index.php?route=/d

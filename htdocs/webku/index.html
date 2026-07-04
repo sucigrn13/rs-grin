@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas Pra-Praktikum 4.3</title>
+</head>
+<body>
+
+    <h2>Tugas JavaScript Sederhana</h2>
+
+    <!-- Tombol -->
+    <button onclick="tampilPesan()">Klik Saya</button>
+
+    <!-- Tempat menampilkan teks -->
+    <p id="hasil"></p>
+
+    <script>
+        // Menampilkan alert saat halaman dibuka
+        alert("Selamat Datang");
+
+        // Fungsi ketika tombol diklik
+        function tampilPesan() {
+            document.getElementById("hasil").innerHTML =
+            "Anda baru saja menekan tombol";
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,379 @@
+/* ===========================
+   RESET & BASE
+=========================== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f0f0;
+    color: #1a1a1a;
+}
+
+/* ===========================
+   TOPBAR — fixed, full width
+=========================== */
+.topbar {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    height: 55px;
+    background: #1a1a1a;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    justify-content: space-between;
+}
+.topbar-title    { color: #fff; font-size: 1.1rem; font-weight: bold; letter-spacing: 1px; }
+.topbar-greeting { color: #aaa; font-size: 0.9rem; }
+
+/* ===========================
+   SIDEBAR — fixed, kiri
+=========================== */
+.sidebar {
+    position: fixed;
+    top: 55px; left: 0; bottom: 47px;
+    width: 200px;
+    background: #2d2d2d;
+    z-index: 900;
+    overflow-y: auto;
+}
+.sidebar a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    padding: 18px 20px;
+    border-bottom: 1px solid #3f3f3f;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+.sidebar a:hover,
+.sidebar a.active { background: #444; color: #fff; }
+
+/* ===========================
+   KONTEN UTAMA
+=========================== */
+.page-wrap {
+    margin-left: 200px;
+    margin-top: 55px;
+    padding: 30px;
+    min-height: calc(100vh - 55px - 47px);
+    background: #f0f0f0;
+}
+
+/* ===========================
+   FOOTER — full width, di bawah semua konten
+   KUNCI: position fixed bottom, left 0, width 100%
+=========================== */
+.page-footer {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 47px;
+    background: #1a1a1a;
+    color: #aaa;
+    text-align: center;
+    line-height: 47px;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    z-index: 1100;
+    box-sizing: border-box;
+}
+
+/* Beri ruang bawah agar konten tidak tertutup footer */
+body { padding-bottom: 47px; }
+
+/* ===========================
+   MODAL ALERT (ganti alert browser)
+   — tampilan gelap seperti contoh
+=========================== */
+.alert-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 9998;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 80px;
+}
+.alert-overlay.aktif { display: flex; }
+
+.alert-box {
+    background: #1e1e1e;
+    color: #f0f0f0;
+    border-radius: 10px;
+    padding: 22px 24px 18px 24px;
+    min-width: 320px;
+    max-width: 440px;
+    width: 90%;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.55);
+    animation: alertIn 0.25s ease;
+}
+.alert-box .alert-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #ffffff;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+.alert-box .alert-msg {
+    font-size: 0.92rem;
+    color: #d0d0d0;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.alert-box .alert-footer {
+    display: flex;
+    justify-content: flex-end;
+}
+.alert-box .btn-ok {
+    background: #e5e7eb;
+    color: #111;
+    border: none;
+    padding: 8px 28px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+.alert-box .btn-ok:hover { background: #d1d5db; }
+
+@keyframes alertIn {
+    from { opacity: 0; transform: scale(0.93) translateY(-15px); }
+    to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+/* ===========================
+   MODAL KONFIRMASI HAPUS
+=========================== */
+.konfirm-overlay {
+    display: none;
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.45);
+    z-index: 9997;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 80px;
+}
+.konfirm-overlay.aktif { display: flex; }
+.konfirm-box {
+    background: #1e1e1e;
+    color: #f0f0f0;
+    border-radius: 10px;
+    padding: 22px 24px 18px 24px;
+    min-width: 320px;
+    max-width: 420px;
+    width: 90%;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.55);
+    animation: alertIn .25s ease;
+}
+.konfirm-box .alert-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #fff;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+    margin-bottom: 12px;
+}
+.konfirm-box .alert-msg {
+    font-size: 0.92rem;
+    color: #d0d0d0;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+.konfirm-box .konfirm-btns {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+.konfirm-box .btn-batal-k {
+    background: #3f3f3f;
+    color: #ddd;
+    border: none;
+    padding: 8px 22px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+.konfirm-box .btn-batal-k:hover { background: #555; }
+.konfirm-box .btn-ya {
+    background: #dc3545;
+    color: #fff;
+    border: none;
+    padding: 8px 22px;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+.konfirm-box .btn-ya:hover { background: #bb2d3b; }
+
+/* ===========================
+   NOTIFIKASI INLINE
+=========================== */
+.notif        { padding: 10px 15px; border-radius: 4px; margin-bottom: 15px; font-size: 0.9rem; }
+.notif-sukses { background: #d1e7dd; color: #0a3622; border: 1px solid #a3cfbb; }
+.notif-hapus  { background: #f8d7da; color: #58151c; border: 1px solid #f1aeb5; }
+
+/* ===========================
+   TOAST — login error (tengah atas)
+=========================== */
+.toast-container {
+    position: fixed;
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    pointer-events: none;
+    width: max-content;
+    max-width: 90vw;
+}
+.toast {
+    min-width: 320px;
+    max-width: 480px;
+    padding: 15px 18px;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    box-shadow: 0 6px 28px rgba(0,0,0,0.22);
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    pointer-events: all;
+    animation: toastDown 0.35s ease;
+    transition: opacity 0.4s, transform 0.4s;
+}
+.toast.hide { opacity: 0; transform: translateY(-20px); }
+.toast-error   { background: #fff3f3; color: #b91c1c; border-left: 5px solid #ef4444; }
+.toast-warning { background: #fffbeb; color: #92400e; border-left: 5px solid #f59e0b; }
+.toast-success { background: #f0fdf4; color: #166534; border-left: 5px solid #22c55e; }
+.toast-info    { background: #eff6ff; color: #1e40af; border-left: 5px solid #3b82f6; }
+.toast-icon    { font-size: 1.15rem; flex-shrink: 0; margin-top: 1px; }
+.toast-body    { flex: 1; line-height: 1.45; }
+.toast-title   { font-weight: 700; margin-bottom: 2px; font-size: 0.9rem; }
+.toast-msg     { opacity: 0.85; }
+.toast-close   {
+    background: none; border: none; cursor: pointer;
+    font-size: 1.1rem; color: inherit; opacity: 0.5;
+    flex-shrink: 0; padding: 0; line-height: 1;
+}
+.toast-close:hover { opacity: 1; }
+@keyframes toastDown {
+    from { opacity: 0; transform: translateY(-30px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ===========================
+   FORM CARD
+=========================== */
+.form-card {
+    background: white; padding: 25px 30px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.08);
+    margin-bottom: 25px; border-radius: 4px;
+}
+.form-card h3    { margin-bottom: 18px; color: #222; font-size: 1.1rem; }
+.form-card label { display: block; margin-bottom: 6px; font-weight: bold; font-size: 0.9rem; }
+.form-card input[type="text"],
+.form-card input[type="file"] {
+    width: 100%; padding: 9px 12px;
+    margin-bottom: 14px; border: 1px solid #ccc;
+    border-radius: 3px; font-size: 0.9rem;
+}
+.form-card input[type="text"]:focus { outline: none; border-color: #555; }
+.btn-tambah { background: #28a745; color: white; border: none; padding: 8px 18px; border-radius: 3px; cursor: pointer; font-size: 0.9rem; margin-right: 8px; }
+.btn-batal  { background: #6c757d; color: white; border: none; padding: 8px 18px; border-radius: 3px; cursor: pointer; font-size: 0.9rem; text-decoration: none; display: inline-block; }
+.btn-tambah:hover { background: #218838; }
+.btn-batal:hover  { background: #5a6268; }
+
+/* ===========================
+   TABEL
+=========================== */
+.table-wrap  { background: white; border-radius: 4px; overflow: hidden; box-shadow: 0 0 8px rgba(0,0,0,0.06); }
+table        { width: 100%; border-collapse: collapse; }
+table th     { background: #2d2d2d; color: white; padding: 13px 15px; text-align: center; font-size: 0.9rem; }
+table td     { padding: 13px 15px; border-bottom: 1px solid #eee; vertical-align: middle; font-size: 0.9rem; }
+table tr:last-child td { border-bottom: none; }
+table img    { width: 75px; height: 75px; object-fit: cover; border-radius: 4px; display: block; margin: auto; }
+.aksi-wrap   { display: flex; flex-direction: column; gap: 5px; align-items: center; }
+.btn-edit    { background: #0d6efd; color: white; border: none; padding: 4px 12px; border-radius: 3px; font-size: 12px; cursor: pointer; text-decoration: none; text-align: center; }
+.btn-hapus   { background: #dc3545; color: white; border: none; padding: 4px 12px; border-radius: 3px; font-size: 12px; cursor: pointer; text-decoration: none; text-align: center; }
+.btn-edit:hover  { background: #0b5ed7; }
+.btn-hapus:hover { background: #bb2d3b; }
+h2 { margin-bottom: 20px; color: #222; }
+
+/* ===========================
+   MODAL DETAIL MAKANAN
+=========================== */
+.modal-overlay {
+    display: none; position: fixed; inset: 0;
+    background: rgba(0,0,0,0.55); z-index: 7000;
+    justify-content: center; align-items: center;
+}
+.modal-overlay.aktif { display: flex; }
+.modal-box {
+    background: white; border-radius: 8px; padding: 30px;
+    max-width: 450px; width: 90%; position: relative;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    animation: alertIn .2s ease;
+}
+.modal-box img   { width: 100%; height: 200px; object-fit: cover; border-radius: 6px; margin-bottom: 15px; }
+.modal-box h3    { color: #222; margin-bottom: 10px; font-size: 1.2rem; }
+.modal-box p     { color: #444; line-height: 1.6; font-size: 0.95rem; }
+.modal-close     { position: absolute; top: 12px; right: 15px; background: none; border: none; font-size: 1.4rem; cursor: pointer; color: #666; }
+.modal-close:hover { color: #dc3545; }
+
+/* ===========================
+   LOGIN PAGE
+=========================== */
+.login-header {
+    background: #1a1a1a; color: #fff;
+    padding: 16px 24px; font-size: 1.1rem;
+    font-weight: bold; letter-spacing: 1px;
+}
+.login-main {
+    flex: 1; display: flex;
+    align-items: center; justify-content: center;
+    padding: 40px 20px;
+}
+.login-footer {
+    position: fixed;
+    bottom: 0; left: 0;
+    width: 100%;
+    background: #1a1a1a; color: #aaa;
+    text-align: center; padding: 14px;
+    font-size: 0.85rem; letter-spacing: 1px;
+    z-index: 100;
+}
+.login-box {
+    max-width: 360px; width: 100%; background: #fff;
+    border: 1px solid #ccc; border-radius: 6px;
+    padding: 30px 25px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.login-box h2  { text-align: center; margin-bottom: 20px; font-size: 1.3rem; color: #222; }
+.form-group    { margin-bottom: 15px; }
+.form-group label { display: block; margin-bottom: 5px; font-size: 0.9rem; }
+.form-group input[type="text"],
+.form-group input[type="password"] {
+    width: 100%; padding: 8px 10px;
+    border: 1px solid #bbb; border-radius: 4px;
+    font-size: 0.9rem; outline: none; transition: border-color 0.2s;
+}
+.form-group input:focus { border-color: #333; }
+.btn-login {
+    width: 100%; padding: 10px;
+    background: #333; color: white;
+    border: none; border-radius: 4px;
+    cursor: pointer; font-size: 1rem; transition: background 0.2s;
+}
+.btn-login:hover { background: #555; }

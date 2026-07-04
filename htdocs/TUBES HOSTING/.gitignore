@@ -1,0 +1,20 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Logs
+*.log
+error_log
+
+# Dependency folders (jaga-jaga kalau nanti pakai composer/npm)
+vendor/
+node_modules/
+
+# File upload pengguna (kalau ada folder upload nanti, jangan ikut di-push)
+app/assets/uploads/

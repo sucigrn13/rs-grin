@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Objek Wisata</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, sans-serif;
+        }
+
+        body{
+            background:#f4f4f4;
+        }
+
+        /* TOPBAR */
+        .topbar{
+            width:100%;
+            height:50px;
+            background:#2d2d2d;
+            position:fixed;
+            top:0;
+            left:0;
+            z-index:1000;
+        }
+
+        /* SIDEBAR */
+        .sidebar{
+            width:220px;
+            height:100vh;
+            background:#3a3a3a;
+            position:fixed;
+            top:50px;
+            left:0;
+        }
+
+        .sidebar a{
+            display:block;
+            padding:20px;
+            color:white;
+            text-decoration:none;
+            text-align:center;
+            border-bottom:1px solid #4b4b4b;
+        }
+
+        .sidebar a:hover{
+            background:#4b4b4b;
+        }
+
+        /* CONTENT */
+        .content{
+            margin-left:240px;
+            margin-top:70px;
+            padding:20px;
+        }
+
+        h1{
+            margin-bottom:20px;
+        }
+
+        /* TABLE */
+        table{
+            width:100%;
+            border-collapse:collapse;
+            background:white;
+        }
+
+        table th{
+            background:#2d2d2d;
+            color:white;
+            padding:15px;
+            text-align:center;
+        }
+
+        table td{
+            padding:15px;
+            border-bottom:1px solid #ddd;
+            vertical-align:middle;
+        }
+
+        table img{
+            width:80px;
+            height:80px;
+            object-fit:cover;
+        }
+
+        .btn-edit{
+            background:#2196f3;
+            color:white;
+            border:none;
+            padding:5px 10px;
+            border-radius:3px;
+            margin-bottom:5px;
+            cursor:pointer;
+        }
+
+        .btn-hapus{
+            background:#f44336;
+            color:white;
+            border:none;
+            padding:5px 10px;
+            border-radius:3px;
+            cursor:pointer;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- TOPBAR -->
+    <div class="topbar"></div>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <a href="dashboard.html">
+            Dashboard
+        </a>
+
+        <a href="makanan_khas.html">
+            Makanan Khas
+        </a>
+
+        <a href="objek_wisata.html">
+            Objek Wisata
+        </a>
+
+        <a href="register.html">
+            Keluar
+        </a>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+        <h1>
+            Daftar Objek Wisata
+        </h1>
+
+        <!-- TABLE -->
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>No</th>
+                    <th>Nama Wisata</th>
+                    <th>Gambar</th>
+                    <th>Deskripsi</th>
+                    <th>Aksi</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <!-- DATA 1 -->
+                <tr>
+
+                    <td>1</td>
+
+                    <td>Pantai Losari</td>
+
+                    <td>
+                        <img src="Pantai_Losari.jpg">
+                    </td>
+
+                    <td>
+                        Tempat wisata terkenal di Kota Makassar.
+                    </td>
+
+                    <td>
+
+                        <button class="btn-edit">
+                            Edit
+                        </button>
+
+                        <br><br>
+
+                        <button class="btn-hapus">
+                            Hapus
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <!-- DATA 2 -->
+                <tr>
+
+                    <td>2</td>
+
+                    <td>Bantimurung</td>
+
+                    <td>
+                        <img src="Bantimurung.jpg">
+                    </td>
+
+                    <td>
+                        Wisata air terjun terkenal di Maros.
+                    </td>
+
+                    <td>
+
+                        <button class="btn-edit">
+                            Edit
+                        </button>
+
+                        <br><br>
+
+                        <button class="btn-hapus">
+                            Hapus
+                        </button>
+
+                    </td>
+
+                </tr>
+
+                <!-- DATA 3 -->
+                <tr>
+
+                    <td>3</td>
+
+                    <td>Tana Toraja</td>
+
+                    <td>
+                        <img src="Tana_Toraja.jpg">
+                    </td>
+
+                    <td>
+                        Daerah wisata budaya dan pegunungan.
+                    </td>
+
+                    <td>
+
+                        <button class="btn-edit">
+                            Edit
+                        </button>
+
+                        <br><br>
+
+                        <button class="btn-hapus">
+                            Hapus
+                        </button>
+
+                    </td>
+
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</body>
+</html>

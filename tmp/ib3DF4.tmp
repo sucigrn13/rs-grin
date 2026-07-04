@@ -1,0 +1,1 @@
+`db_rs`.`pasien`, CONSTRAINT `pasien_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE

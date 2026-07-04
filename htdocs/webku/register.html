@@ -1,0 +1,125 @@
+REGISTER
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrasi Akun</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f1f1f1;
+        }
+
+        .container{
+            width:70%;
+            margin:40px auto;
+            background:white;
+            box-shadow:0 0 10px rgba(0,0,0,0.3);
+        }
+
+        .header{
+            background:#2d2d2d;
+            color:white;
+            text-align:center;
+            padding:30px;
+        }
+
+        .header h1{
+            font-size:40px;
+        }
+
+        .form-box{
+            width:50%;
+            margin:40px auto;
+            background:#fafafa;
+            padding:30px;
+            border-radius:5px;
+            box-shadow:0 0 5px rgba(0,0,0,0.2);
+        }
+
+        label{
+            display:block;
+            margin-top:15px;
+            margin-bottom:5px;
+            font-weight:bold;
+        }
+
+        input, select{
+            width:100%;
+            padding:10px;
+            border:1px solid #ccc;
+            border-radius:3px;
+        }
+
+        .btn{
+            margin-top:25px;
+            width:100%;
+            padding:12px;
+            background:#24b04a;
+            color:white;
+            border:none;
+            border-radius:25px;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        .btn:hover{
+            background:#1c943d;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Registrasi Akun</h1>
+        </div>
+
+        <div class="form-box">
+
+            <form>
+
+                <label>Nama Lengkap:</label>
+                <input type="text" placeholder="Masukkan nama lengkap">
+
+                <label>Email:</label>
+                <input type="email" placeholder="Masukkan email">
+
+                <label>Username:</label>
+                <input type="text" placeholder="Buat username">
+
+                <label>Kata Sandi:</label>
+                <input type="password" placeholder="Masukkan kata sandi">
+
+                <label>Jenis Kelam-in:</label>
+                <select>
+                    <option>Laki-laki</option>
+                    <option>Perempuan</option>
+                </select>
+
+                <label>Tanggal Lahir:</label>
+                <input type="date">
+
+                <label>Unggah Foto Profil:</label>
+                <input type="file">
+
+                <button type="submit" class="btn">DAFTAR</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,2 @@
+2026-07-04 22:25:55 0x3640  Cannot drop table `db_rs`.`dokter`
+because it is referenced by `db_rs`.`pemeriksaan`

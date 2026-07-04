@@ -1,0 +1,470 @@
+03:16:15  [main] 	Initializing Control Panel
+03:16:15  [main] 	Windows Version:  Enterprise  64-bit
+03:16:15  [main] 	XAMPP Version: 8.2.12
+03:16:15  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+03:16:15  [main] 	Running with Administrator rights - good!
+03:16:15  [main] 	XAMPP Installation Directory: "d:\xampp\"
+03:16:15  [main] 	Checking for prerequisites
+03:16:18  [main] 	All prerequisites found
+03:16:18  [main] 	Initializing Modules
+03:16:18  [filezilla] 	XAMPP FileZilla is already running on port 21
+03:16:18  [filezilla] 	XAMPP FileZilla is already running on port 14147
+03:16:18  [mercury] 	XAMPP Mercury is already running on port 25
+03:16:18  [mercury] 	XAMPP Mercury is already running on port 79
+03:16:18  [mercury] 	XAMPP Mercury is already running on port 105
+03:16:18  [mercury] 	XAMPP Mercury is already running on port 106
+03:16:18  [mercury] 	XAMPP Mercury is already running on port 110
+03:16:18  [mercury] 	XAMPP Mercury is already running on port 143
+03:16:18  [mercury] 	XAMPP Mercury is already running on port 2224
+03:16:18  [Tomcat] 	Java is already running on port 8005!
+03:16:18  [Tomcat] 	Is Tomcat already running?
+03:16:18  [Tomcat] 	Problem detected!
+03:16:18  [Tomcat] 	Port 8080 in use by "C:\Program Files\Docker\Docker\resources\com.docker.backend.exe"!
+03:16:18  [Tomcat] 	Tomcat WILL NOT start without the configured ports free!
+03:16:18  [Tomcat] 	You need to uninstall/disable/reconfigure the blocking application
+03:16:18  [Tomcat] 	or reconfigure Tomcat and the Control Panel to listen on a different port
+03:16:18  [main] 	Starting Check-Timer
+03:16:18  [main] 	Control Panel Ready
+03:16:21  [Apache] 	Attempting to start Apache app...
+03:16:21  [Apache] 	Status change detected: running
+03:16:25  [mysql] 	Attempting to start MySQL app...
+03:16:25  [mysql] 	Status change detected: running
+03:16:26  [mysql] 	Status change detected: stopped
+03:16:26  [mysql] 	Error: MySQL shutdown unexpectedly.
+03:16:26  [mysql] 	This may be due to a blocked port, missing dependencies, 
+03:16:26  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+03:16:26  [mysql] 	Press the Logs button to view error logs and check
+03:16:26  [mysql] 	the Windows Event Viewer for more clues
+03:16:26  [mysql] 	If you need more help, copy and post this
+03:16:26  [mysql] 	entire log window on the forums
+03:17:15  [Apache] 	Status change detected: stopped
+03:17:15  [Apache] 	Error: Apache shutdown unexpectedly.
+03:17:15  [Apache] 	This may be due to a blocked port, missing dependencies, 
+03:17:15  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+03:17:15  [Apache] 	Press the Logs button to view error logs and check
+03:17:15  [Apache] 	the Windows Event Viewer for more clues
+03:17:15  [Apache] 	If you need more help, copy and post this
+03:17:15  [Apache] 	entire log window on the forums
+03:17:15  [filezilla] 	Status change detected: stopped
+03:17:15  [filezilla] 	Error: FileZilla shutdown unexpectedly.
+03:17:15  [filezilla] 	This may be due to a blocked port, missing dependencies, 
+03:17:15  [filezilla] 	improper privileges, a crash, or a shutdown by another method.
+03:17:15  [filezilla] 	Press the Logs button to view error logs and check
+03:17:15  [filezilla] 	the Windows Event Viewer for more clues
+03:17:15  [filezilla] 	If you need more help, copy and post this
+03:17:15  [filezilla] 	entire log window on the forums
+03:17:15  [mercury] 	Status change detected: stopped
+03:17:16  [mercury] 	Error: Mercury shutdown unexpectedly.
+03:17:16  [mercury] 	This may be due to a blocked port, missing dependencies, 
+03:17:16  [mercury] 	improper privileges, a crash, or a shutdown by another method.
+03:17:16  [mercury] 	Press the Logs button to view error logs and check
+03:17:16  [mercury] 	the Windows Event Viewer for more clues
+03:17:16  [mercury] 	If you need more help, copy and post this
+03:17:16  [mercury] 	entire log window on the forums
+03:17:16  [Apache] 	Status change detected: running
+03:17:16  [filezilla] 	Status change detected: running
+03:17:16  [mercury] 	Status change detected: running
+03:18:58  [Apache] 	Status change detected: stopped
+03:18:58  [Apache] 	Error: Apache shutdown unexpectedly.
+03:18:58  [Apache] 	This may be due to a blocked port, missing dependencies, 
+03:18:58  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+03:18:58  [Apache] 	Press the Logs button to view error logs and check
+03:18:58  [Apache] 	the Windows Event Viewer for more clues
+03:18:58  [Apache] 	If you need more help, copy and post this
+03:18:58  [Apache] 	entire log window on the forums
+03:18:59  [filezilla] 	Status change detected: stopped
+03:18:59  [filezilla] 	Error: FileZilla shutdown unexpectedly.
+03:18:59  [filezilla] 	This may be due to a blocked port, missing dependencies, 
+03:18:59  [filezilla] 	improper privileges, a crash, or a shutdown by another method.
+03:18:59  [filezilla] 	Press the Logs button to view error logs and check
+03:18:59  [filezilla] 	the Windows Event Viewer for more clues
+03:18:59  [filezilla] 	If you need more help, copy and post this
+03:18:59  [filezilla] 	entire log window on the forums
+03:18:59  [mercury] 	Status change detected: stopped
+03:18:59  [mercury] 	Error: Mercury shutdown unexpectedly.
+03:18:59  [mercury] 	This may be due to a blocked port, missing dependencies, 
+03:18:59  [mercury] 	improper privileges, a crash, or a shutdown by another method.
+03:18:59  [mercury] 	Press the Logs button to view error logs and check
+03:18:59  [mercury] 	the Windows Event Viewer for more clues
+03:18:59  [mercury] 	If you need more help, copy and post this
+03:18:59  [mercury] 	entire log window on the forums
+03:18:59  [Apache] 	Status change detected: running
+03:18:59  [filezilla] 	Status change detected: running
+03:18:59  [mercury] 	Status change detected: running
+03:19:25  [Apache] 	Status change detected: stopped
+03:19:25  [Apache] 	Error: Apache shutdown unexpectedly.
+03:19:25  [Apache] 	This may be due to a blocked port, missing dependencies, 
+03:19:25  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+03:19:25  [Apache] 	Press the Logs button to view error logs and check
+03:19:25  [Apache] 	the Windows Event Viewer for more clues
+03:19:26  [Apache] 	If you need more help, copy and post this
+03:19:26  [Apache] 	entire log window on the forums
+03:19:26  [filezilla] 	Status change detected: stopped
+03:19:26  [filezilla] 	Error: FileZilla shutdown unexpectedly.
+03:19:26  [filezilla] 	This may be due to a blocked port, missing dependencies, 
+03:19:26  [filezilla] 	improper privileges, a crash, or a shutdown by another method.
+03:19:26  [filezilla] 	Press the Logs button to view error logs and check
+03:19:26  [filezilla] 	the Windows Event Viewer for more clues
+03:19:26  [filezilla] 	If you need more help, copy and post this
+03:19:26  [filezilla] 	entire log window on the forums
+03:19:26  [mercury] 	Status change detected: stopped
+03:19:26  [mercury] 	Error: Mercury shutdown unexpectedly.
+03:19:26  [mercury] 	This may be due to a blocked port, missing dependencies, 
+03:19:26  [mercury] 	improper privileges, a crash, or a shutdown by another method.
+03:19:26  [mercury] 	Press the Logs button to view error logs and check
+03:19:26  [mercury] 	the Windows Event Viewer for more clues
+03:19:26  [mercury] 	If you need more help, copy and post this
+03:19:26  [mercury] 	entire log window on the forums
+03:19:26  [Apache] 	Status change detected: running
+03:19:26  [filezilla] 	Status change detected: running
+03:19:26  [mercury] 	Status change detected: running
+03:33:12  [Apache] 	Attempting to stop Apache (PID: 26476)
+03:33:12  [Apache] 	Attempting to stop Apache (PID: 34788)
+03:33:12  [Apache] 	Status change detected: stopped
+03:33:17  [Apache] 	Attempting to start Apache app...
+03:33:17  [Apache] 	Status change detected: running
+03:33:19  [Apache] 	Attempting to stop Apache (PID: 6524)
+03:33:19  [Apache] 	Attempting to stop Apache (PID: 1928)
+03:33:20  [Apache] 	Status change detected: stopped
+03:33:34  [Apache] 	Attempting to start Apache app...
+03:33:34  [Apache] 	Status change detected: running
+04:09:13  [Apache] 	Attempting to stop Apache (PID: 21080)
+04:09:13  [Apache] 	Attempting to stop Apache (PID: 1796)
+04:09:13  [Apache] 	Status change detected: stopped
+04:09:40  [Apache] 	Attempting to start Apache app...
+04:09:41  [Apache] 	Status change detected: running
+04:09:44  [mysql] 	Attempting to start MySQL app...
+04:09:44  [mysql] 	Status change detected: running
+04:49:13  [main] 	Deinitializing Modules
+04:49:13  [main] 	Deinitializing Control Panel
+
+18:50:30  [main] 	Initializing Control Panel
+18:50:30  [main] 	Windows Version:  Enterprise  64-bit
+18:50:30  [main] 	XAMPP Version: 8.2.12
+18:50:30  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+18:50:30  [main] 	Running with Administrator rights - good!
+18:50:30  [main] 	XAMPP Installation Directory: "d:\xampp\"
+18:50:30  [main] 	Checking for prerequisites
+18:50:31  [main] 	All prerequisites found
+18:50:31  [main] 	Initializing Modules
+18:50:31  [Apache] 	XAMPP Apache is already running on port 80
+18:50:31  [Apache] 	XAMPP Apache is already running on port 443
+18:50:31  [main] 	Starting Check-Timer
+18:50:31  [main] 	Control Panel Ready
+18:51:11  [Apache] 	Status change detected: stopped
+18:51:11  [Apache] 	Error: Apache shutdown unexpectedly.
+18:51:11  [Apache] 	This may be due to a blocked port, missing dependencies, 
+18:51:11  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+18:51:11  [Apache] 	Press the Logs button to view error logs and check
+18:51:11  [Apache] 	the Windows Event Viewer for more clues
+18:51:11  [Apache] 	If you need more help, copy and post this
+18:51:11  [Apache] 	entire log window on the forums
+18:51:16  [Apache] 	Status change detected: running
+18:51:19  [Apache] 	Status change detected: stopped
+18:51:19  [Apache] 	Error: Apache shutdown unexpectedly.
+18:51:19  [Apache] 	This may be due to a blocked port, missing dependencies, 
+18:51:19  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+18:51:19  [Apache] 	Press the Logs button to view error logs and check
+18:51:19  [Apache] 	the Windows Event Viewer for more clues
+18:51:19  [Apache] 	If you need more help, copy and post this
+18:51:19  [Apache] 	entire log window on the forums
+18:51:28  [mysql] 	Status change detected: running
+18:51:28  [mysql] 	Status change detected: stopped
+18:51:28  [mysql] 	Error: MySQL shutdown unexpectedly.
+18:51:28  [mysql] 	This may be due to a blocked port, missing dependencies, 
+18:51:28  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+18:51:28  [mysql] 	Press the Logs button to view error logs and check
+18:51:28  [mysql] 	the Windows Event Viewer for more clues
+18:51:28  [mysql] 	If you need more help, copy and post this
+18:51:28  [mysql] 	entire log window on the forums
+22:44:31  [main] 	Deinitializing Modules
+22:44:31  [main] 	Deinitializing Control Panel
+
+18:51:05  [main] 	Initializing Control Panel
+18:51:05  [main] 	Windows Version:  Enterprise  64-bit
+18:51:05  [main] 	XAMPP Version: 8.2.12
+18:51:05  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+18:51:05  [main] 	Running with Administrator rights - good!
+18:51:05  [main] 	XAMPP Installation Directory: "d:\xampp\"
+18:51:05  [main] 	Checking for prerequisites
+18:51:05  [main] 	All prerequisites found
+18:51:05  [main] 	Initializing Modules
+18:51:05  [Apache] 	XAMPP Apache is already running on port 80
+18:51:05  [Apache] 	XAMPP Apache is already running on port 443
+18:51:05  [main] 	Starting Check-Timer
+18:51:05  [main] 	Control Panel Ready
+18:51:11  [Apache] 	Attempting to stop Apache (PID: 31236)
+18:51:11  [Apache] 	Attempting to stop Apache (PID: 10204)
+18:51:11  [Apache] 	Status change detected: stopped
+18:51:16  [Apache] 	Installing service...
+18:51:18  [Apache] 	Successful!
+18:51:19  [Apache] 	Attempting to start Apache service...
+18:51:20  [Apache] 	Attempting to start Apache service...
+18:51:21  [Apache] 	Status change detected: running
+18:51:27  [mysql] 	Installing service...
+18:51:28  [mysql] 	Successful!
+18:51:30  [mysql] 	Attempting to start MySQL service...
+18:51:31  [mysql] 	Status change detected: running
+18:51:31  [mysql] 	Attempting to stop MySQL service...
+18:51:32  [mysql] 	Status change detected: stopped
+18:51:35  [mysql] 	Attempting to start MySQL service...
+18:51:36  [mysql] 	Status change detected: running
+18:51:37  [mysql] 	Attempting to stop MySQL service...
+18:51:38  [mysql] 	Status change detected: stopped
+18:51:40  [mysql] 	Attempting to start MySQL service...
+18:51:41  [mysql] 	Status change detected: running
+22:44:31  [main] 	Deinitializing Modules
+22:44:31  [main] 	Deinitializing Control Panel
+
+20:56:56  [main] 	Initializing Control Panel
+20:56:56  [main] 	Windows Version:  Enterprise  64-bit
+20:56:56  [main] 	XAMPP Version: 8.2.12
+20:56:56  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+20:56:56  [main] 	Running with Administrator rights - good!
+20:56:56  [main] 	XAMPP Installation Directory: "d:\xampp\"
+20:56:56  [main] 	Checking for prerequisites
+20:57:00  [main] 	All prerequisites found
+20:57:00  [main] 	Initializing Modules
+20:57:00  [Apache] 	XAMPP Apache Service is already running on port 80
+20:57:00  [Apache] 	XAMPP Apache Service is already running on port 443
+20:57:00  [mysql] 	XAMPP MySQL Service is already running on port 3306
+20:57:00  [main] 	Starting Check-Timer
+20:57:00  [main] 	Control Panel Ready
+20:57:05  [Apache] 	Attempting to stop Apache service...
+20:57:07  [Apache] 	Attempting to stop Apache service...
+20:57:08  [Apache] 	Attempting to stop Apache service...
+20:57:08  [Apache] 	Status change detected: stopped
+20:57:09  [Apache] 	Attempting to start Apache service...
+20:57:10  [Apache] 	Status change detected: running
+20:57:13  [Apache] 	Attempting to stop Apache service...
+20:57:15  [Apache] 	Attempting to stop Apache service...
+20:57:16  [Apache] 	Attempting to stop Apache service...
+20:57:16  [Apache] 	Status change detected: stopped
+00:12:37  [main] 	Deinitializing Modules
+00:12:37  [main] 	Deinitializing Control Panel
+
+12:10:49  [main] 	Initializing Control Panel
+12:10:49  [main] 	Windows Version:  Enterprise  64-bit
+12:10:49  [main] 	XAMPP Version: 8.2.12
+12:10:49  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+12:10:49  [main] 	Running with Administrator rights - good!
+12:10:49  [main] 	XAMPP Installation Directory: "d:\xampp\"
+12:10:49  [main] 	Checking for prerequisites
+12:10:53  [main] 	All prerequisites found
+12:10:53  [main] 	Initializing Modules
+12:10:53  [mysql] 	XAMPP MySQL Service is already running on port 3306
+12:10:53  [main] 	Starting Check-Timer
+12:10:53  [main] 	Control Panel Ready
+14:39:30  [main] 	Deinitializing Modules
+14:39:30  [main] 	Deinitializing Control Panel
+
+12:11:22  [main] 	Initializing Control Panel
+12:11:22  [main] 	Windows Version:  Enterprise  64-bit
+12:11:22  [main] 	XAMPP Version: 8.2.12
+12:11:22  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+12:11:22  [main] 	Running with Administrator rights - good!
+12:11:22  [main] 	XAMPP Installation Directory: "d:\xampp\"
+12:11:22  [main] 	Checking for prerequisites
+12:11:22  [main] 	All prerequisites found
+12:11:22  [main] 	Initializing Modules
+12:11:22  [mysql] 	XAMPP MySQL Service is already running on port 3306
+12:11:22  [main] 	Starting Check-Timer
+12:11:22  [main] 	Control Panel Ready
+14:39:30  [main] 	Deinitializing Modules
+14:39:30  [main] 	Deinitializing Control Panel
+
+17:31:50  [main] 	Initializing Control Panel
+17:31:50  [main] 	Windows Version:  Enterprise  64-bit
+17:31:50  [main] 	XAMPP Version: 8.2.12
+17:31:50  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+17:31:50  [main] 	Running with Administrator rights - good!
+17:31:50  [main] 	XAMPP Installation Directory: "d:\xampp\"
+17:31:50  [main] 	Checking for prerequisites
+17:31:52  [main] 	All prerequisites found
+17:31:52  [main] 	Initializing Modules
+17:31:52  [mysql] 	XAMPP MySQL Service is already running on port 3306
+17:31:52  [main] 	Starting Check-Timer
+17:31:52  [main] 	Control Panel Ready
+17:31:57  [Apache] 	Attempting to start Apache service...
+17:31:58  [Apache] 	Status change detected: running
+00:56:21  [main] 	Deinitializing Modules
+00:56:21  [main] 	Deinitializing Control Panel
+
+00:06:12  [main] 	Initializing Control Panel
+00:06:12  [main] 	Windows Version:  Enterprise  64-bit
+00:06:12  [main] 	XAMPP Version: 8.2.12
+00:06:12  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+00:06:12  [main] 	Running with Administrator rights - good!
+00:06:12  [main] 	XAMPP Installation Directory: "d:\xampp\"
+00:06:12  [main] 	Checking for prerequisites
+00:06:16  [main] 	All prerequisites found
+00:06:16  [main] 	Initializing Modules
+00:06:16  [Apache] 	XAMPP Apache Service is already running on port 80
+00:06:16  [Apache] 	XAMPP Apache Service is already running on port 443
+00:06:16  [mysql] 	XAMPP MySQL Service is already running on port 3306
+00:06:16  [main] 	Starting Check-Timer
+00:06:16  [main] 	Control Panel Ready
+01:09:36  [main] 	Deinitializing Modules
+01:09:36  [main] 	Deinitializing Control Panel
+
+23:46:43  [main] 	Initializing Control Panel
+23:46:43  [main] 	Windows Version:  Enterprise  64-bit
+23:46:43  [main] 	XAMPP Version: 8.2.12
+23:46:44  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+23:46:44  [main] 	Running with Administrator rights - good!
+23:46:44  [main] 	XAMPP Installation Directory: "d:\xampp\"
+23:46:44  [main] 	Checking for prerequisites
+23:46:49  [main] 	All prerequisites found
+23:46:49  [main] 	Initializing Modules
+23:46:49  [Apache] 	XAMPP Apache Service is already running on port 80
+23:46:49  [Apache] 	XAMPP Apache Service is already running on port 443
+23:46:49  [mysql] 	XAMPP MySQL Service is already running on port 3306
+23:46:49  [main] 	Starting Check-Timer
+23:46:49  [main] 	Control Panel Ready
+23:46:58  [Apache] 	Attempting to stop Apache service...
+23:47:02  [Apache] 	Status change detected: stopped
+23:47:05  [Apache] 	Attempting to start Apache service...
+23:47:08  [Apache] 	Status change detected: running
+23:47:08  [Apache] 	Attempting to stop Apache service...
+01:28:18  [main] 	Deinitializing Modules
+01:28:18  [main] 	Deinitializing Control Panel
+
+20:39:02  [main] 	Initializing Control Panel
+20:39:02  [main] 	Windows Version:  Enterprise  64-bit
+20:39:02  [main] 	XAMPP Version: 8.2.12
+20:39:02  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+20:39:02  [main] 	Running with Administrator rights - good!
+20:39:02  [main] 	XAMPP Installation Directory: "d:\xampp\"
+20:39:02  [main] 	Checking for prerequisites
+20:39:04  [main] 	All prerequisites found
+20:39:04  [main] 	Initializing Modules
+20:39:04  [Apache] 	XAMPP Apache Service is already running on port 80
+20:39:04  [Apache] 	XAMPP Apache Service is already running on port 443
+20:39:04  [mysql] 	XAMPP MySQL Service is already running on port 3306
+20:39:04  [main] 	Starting Check-Timer
+20:39:04  [main] 	Control Panel Ready
+20:39:07  [Apache] 	Attempting to stop Apache service...
+20:39:09  [mysql] 	Attempting to stop MySQL service...
+20:39:11  [mysql] 	Status change detected: stopped
+20:39:11  [Apache] 	Status change detected: stopped
+21:38:23  [main] 	Deinitializing Modules
+21:38:24  [main] 	Deinitializing Control Panel
+
+20:38:59  [main] 	Initializing Control Panel
+20:38:59  [main] 	Windows Version:  Enterprise  64-bit
+20:38:59  [main] 	XAMPP Version: 8.2.12
+20:38:59  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+20:38:59  [main] 	Running with Administrator rights - good!
+20:38:59  [main] 	XAMPP Installation Directory: "d:\xampp\"
+20:38:59  [main] 	Checking for prerequisites
+20:39:04  [main] 	All prerequisites found
+20:39:04  [main] 	Initializing Modules
+20:39:04  [Apache] 	XAMPP Apache Service is already running on port 80
+20:39:04  [Apache] 	XAMPP Apache Service is already running on port 443
+20:39:04  [mysql] 	XAMPP MySQL Service is already running on port 3306
+20:39:04  [main] 	Starting Check-Timer
+20:39:04  [main] 	Control Panel Ready
+20:39:10  [mysql] 	Status change detected: stopped
+20:39:10  [mysql] 	Error: MySQL shutdown unexpectedly.
+20:39:10  [mysql] 	This may be due to a blocked port, missing dependencies, 
+20:39:10  [mysql] 	improper privileges, a crash, or a shutdown by another method.
+20:39:10  [mysql] 	Press the Logs button to view error logs and check
+20:39:10  [mysql] 	the Windows Event Viewer for more clues
+20:39:10  [mysql] 	If you need more help, copy and post this
+20:39:10  [mysql] 	entire log window on the forums
+20:39:11  [Apache] 	Status change detected: stopped
+20:39:11  [Apache] 	Error: Apache shutdown unexpectedly.
+20:39:11  [Apache] 	This may be due to a blocked port, missing dependencies, 
+20:39:11  [Apache] 	improper privileges, a crash, or a shutdown by another method.
+20:39:11  [Apache] 	Press the Logs button to view error logs and check
+20:39:11  [Apache] 	the Windows Event Viewer for more clues
+20:39:11  [Apache] 	If you need more help, copy and post this
+20:39:11  [Apache] 	entire log window on the forums
+21:38:23  [main] 	Deinitializing Modules
+21:38:24  [main] 	Deinitializing Control Panel
+
+13:39:44  [main] 	Initializing Control Panel
+13:39:44  [main] 	Windows Version:  Enterprise  64-bit
+13:39:44  [main] 	XAMPP Version: 8.2.12
+13:39:44  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+13:39:44  [main] 	Running with Administrator rights - good!
+13:39:44  [main] 	XAMPP Installation Directory: "d:\xampp\"
+13:39:44  [main] 	Checking for prerequisites
+13:39:49  [main] 	All prerequisites found
+13:39:49  [main] 	Initializing Modules
+13:39:49  [Apache] 	XAMPP Apache Service is already running on port 80
+13:39:49  [Apache] 	XAMPP Apache Service is already running on port 443
+13:39:49  [mysql] 	XAMPP MySQL Service is already running on port 3306
+13:39:49  [main] 	Starting Check-Timer
+13:39:49  [main] 	Control Panel Ready
+15:31:01  [main] 	Deinitializing Modules
+15:31:01  [main] 	Deinitializing Control Panel
+
+01:20:33  [main] 	Initializing Control Panel
+01:20:33  [main] 	Windows Version:  Enterprise  64-bit
+01:20:33  [main] 	XAMPP Version: 8.2.12
+01:20:33  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+01:20:33  [main] 	Running with Administrator rights - good!
+01:20:33  [main] 	XAMPP Installation Directory: "d:\xampp\"
+01:20:33  [main] 	Checking for prerequisites
+01:20:38  [main] 	All prerequisites found
+01:20:38  [main] 	Initializing Modules
+01:20:38  [Apache] 	XAMPP Apache Service is already running on port 80
+01:20:38  [Apache] 	XAMPP Apache Service is already running on port 443
+01:20:38  [mysql] 	XAMPP MySQL Service is already running on port 3306
+01:20:38  [main] 	Starting Check-Timer
+01:20:38  [main] 	Control Panel Ready
+03:16:41  [main] 	Deinitializing Modules
+03:16:41  [main] 	Deinitializing Control Panel
+
+16:45:56  [main] 	Initializing Control Panel
+16:45:56  [main] 	Windows Version:  Enterprise  64-bit
+16:45:56  [main] 	XAMPP Version: 8.2.12
+16:45:56  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+16:45:56  [main] 	Running with Administrator rights - good!
+16:45:56  [main] 	XAMPP Installation Directory: "d:\xampp\"
+16:45:56  [main] 	Checking for prerequisites
+16:46:00  [main] 	All prerequisites found
+16:46:00  [main] 	Initializing Modules
+16:46:00  [Apache] 	XAMPP Apache Service is already running on port 80
+16:46:00  [Apache] 	XAMPP Apache Service is already running on port 443
+16:46:00  [mysql] 	XAMPP MySQL Service is already running on port 3306
+16:46:00  [main] 	Starting Check-Timer
+16:46:00  [main] 	Control Panel Ready
+02:03:35  [main] 	Deinitializing Modules
+02:03:35  [main] 	Deinitializing Control Panel
+
+15:21:39  [main] 	Initializing Control Panel
+15:21:39  [main] 	Windows Version:  Enterprise  64-bit
+15:21:39  [main] 	XAMPP Version: 8.2.12
+15:21:39  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+15:21:39  [main] 	Running with Administrator rights - good!
+15:21:39  [main] 	XAMPP Installation Directory: "d:\xampp\"
+15:21:39  [main] 	Checking for prerequisites
+15:21:43  [main] 	All prerequisites found
+15:21:43  [main] 	Initializing Modules
+15:21:43  [Apache] 	XAMPP Apache Service is already running on port 80
+15:21:43  [Apache] 	XAMPP Apache Service is already running on port 443
+15:21:43  [mysql] 	XAMPP MySQL Service is already running on port 3306
+15:21:43  [main] 	Starting Check-Timer
+15:21:43  [main] 	Control Panel Ready
+22:54:48  [main] 	Deinitializing Modules
+22:54:48  [main] 	Deinitializing Control Panel
+
+20:25:13  [main] 	Initializing Control Panel
+20:25:13  [main] 	Windows Version:  Enterprise  64-bit
+20:25:13  [main] 	XAMPP Version: 8.2.12
+20:25:13  [main] 	Control Panel Version: 3.3.0  [ Compiled: Apr 6th 2021 ]
+20:25:13  [main] 	Running with Administrator rights - good!
+20:25:13  [main] 	XAMPP Installation Directory: "d:\xampp\"
+20:25:13  [main] 	Checking for prerequisites
+20:25:17  [main] 	All prerequisites found
+20:25:17  [main] 	Initializing Modules
+20:25:17  [Apache] 	XAMPP Apache Service is already running on port 80
+20:25:17  [Apache] 	XAMPP Apache Service is already running on port 443
+20:25:17  [mysql] 	XAMPP MySQL Service is already running on port 3306
+20:25:17  [main] 	Starting Check-Timer
+20:25:17  [main] 	Control Panel Ready
+21:06:33  [main] 	Deinitializing Modules
+21:06:33  [main] 	Deinitializing Control Panel
+
