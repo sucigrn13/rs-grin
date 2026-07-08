@@ -1,9 +1,9 @@
 <?php
 
-$host = "localhost";
-$user = "root";
-$pass = "";
-$db   = "db_rs";
+$host = "sql202.infinityfree.com";
+$user = "if0_42337722";
+$pass = "lfyLtFRjA7UHlv";
+$db   = "if0_42337722_db_rs";
 
 $conn = mysqli_connect($host, $user, $pass, $db);
 
